@@ -84,10 +84,6 @@ Several terminal-opening features are currently Windows-oriented and use `start 
 
 The `window` command is also early-stage and may not work consistently across platforms.
 
-## Project Status
-
-Quicker is an early-access work in progress. Some features are not finished yet, and commands and behavior may change as the project develops.
-
 ## About the Developer
 
 I am an independent developer who enjoys learning and building new things. Quicker is part of my work to understand Python application structure, terminal interfaces, operating-system commands, and AI APIs.
