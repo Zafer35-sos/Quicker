@@ -20,7 +20,7 @@ This project is a learning-focused experiment in building a simple developer com
 | Command | Description |
 | --- | --- |
 | `ls [path]` | Lists files and folders in the current or specified directory |
-| `cd [path]` | Changes the current directory |
+| `cd [path]` | Changes directories |
 | `color <red|green|blue|reset>` | Changes the shell prompt color |
 | `aichat [arg]` | Opens a new terminal window for Gemini chat |
 | `window` | Attempts to open a new terminal window |
@@ -92,3 +92,5 @@ I used AI during the development stages as guidance and as a teacher. I did not 
 
 
 ## Note
+
+This project is unfinished, but it has earned its meaning. I have decided to move on.
