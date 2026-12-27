@@ -89,3 +89,6 @@ The `window` command is also early-stage and may not work consistently across pl
 I am an independent developer who enjoys learning and building new things. Quicker is part of my work to understand Python application structure, terminal interfaces, operating-system commands, and AI APIs.
 
 I used AI during the development stages as guidance and as a teacher. I did not step back and let AI do the coding for me; I used it to learn, understand options, and guide my own implementation.
+
+
+## Note
