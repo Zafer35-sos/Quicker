@@ -93,4 +93,4 @@ I used AI during the development stages as guidance and as a teacher. I did not 
 
 ## Note
 
-This project is unfinished, but it has earned its meaning. I have decided to move on.
+Although this project remains unfinished, it fulfilled its purpose as a learning experience, and I've decided to move on to other projects.
